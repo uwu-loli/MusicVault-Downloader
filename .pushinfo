@@ -1,0 +1,8 @@
+{
+  "name": "MusicVault-Downloader",
+  "original_name": "music_down-bot-2020",
+  "type": "music",
+  "stack": "Discord.js 12, YouTube API, SoundCloud API",
+  "year": "2020",
+  "description": "Скачивание и воспроизведение музыки из различных источников"
+}
